@@ -4,9 +4,12 @@
 
 I study Computer Science at **Özyeğin University** in Istanbul. I’m moving toward mechatronics to bring mechanical design, electronics and software together.
 
-[Replay the decisive turn](https://vagifisma.github.io/VagifIsma/replay.html?game=snake&step=135) · [Step through Queens](https://vagifisma.github.io/VagifIsma/replay.html?game=queens) · [All repositories](https://github.com/VagifIsma?tab=repositories)
+[Meridian Ground Station](https://github.com/VagifIsma/meridian-ground-station) · [Replay the decisive turn](https://vagifisma.github.io/VagifIsma/replay.html?game=snake&step=135) · [Step through Queens](https://vagifisma.github.io/VagifIsma/replay.html?game=queens) · [All repositories](https://github.com/VagifIsma?tab=repositories)
 
 ## Engineering experience
+
+**[Meridian Ground Station](https://github.com/VagifIsma/meridian-ground-station) · Rust and Three.js**<br>
+I rebuilt the ground station concept as an independent simulator. [Explore the two flight views](https://github.com/VagifIsma/meridian-ground-station#explore-the-console) or [inspect the receiver](https://github.com/VagifIsma/meridian-ground-station/blob/main/src/telemetry.rs) to see how it buffers backup packets during a link outage.
 
 **Özyeğin University · Satellite and rover teams**<br>
 I co-developed ground station software in Rust for satellite telemetry. On the rover team, I model parts in SOLIDWORKS and Inventor and test designs in Ansys.
