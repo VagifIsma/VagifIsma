@@ -1,8 +1,18 @@
 ![Vagif Ismayilov (C1b3r_K1ng) — Software and systems](./orbit.gif)
 
-I build tools for video processing, satellite telemetry and workflow automation. I study Computer Science at **Özyeğin University** in Istanbul, focusing on hardware, systems and networks.
+**I’m Vagif Ismayilov. I build tools for video processing, satellite telemetry and automation.**
 
-[Watch a Snake match](https://github.com/VagifIsma/snake-arena-agent#interactive-demo) · [See Queens solved](https://github.com/VagifIsma/puzzle-agents#interactive-demo) · [Browse all repositories](https://github.com/VagifIsma?tab=repositories)
+I study Computer Science at **Özyeğin University** in Istanbul, focusing on hardware, systems and networks.
+
+[Replay the decisive turn](https://vagifisma.github.io/VagifIsma/replay.html?game=snake&step=135) · [Step through Queens](https://vagifisma.github.io/VagifIsma/replay.html?game=queens) · [All repositories](https://github.com/VagifIsma?tab=repositories)
+
+## Algorithms in action
+
+| [Competitive Snake AI](https://github.com/VagifIsma/snake-arena-agent) | [Puzzle Agents](https://github.com/VagifIsma/puzzle-agents) |
+| --- | --- |
+| [![Snake agent versus Greedy, seed 0](./docs/snake-arena-agent.gif)](https://vagifisma.github.io/VagifIsma/replay.html?game=snake) | [![Sixteen queens revealed row by row, seed 7](./docs/puzzle-agents.gif)](https://vagifisma.github.io/VagifIsma/replay.html?game=queens) |
+| **Can the shorter snake win?** Greedy leads 12 to 10 on turn 135. Step forward once to see why open space matters. | **Where can 16 queens fit?** Each row, column and region needs one queen. Even diagonal neighbors are forbidden. |
+| [Inspect turn 135](https://vagifisma.github.io/VagifIsma/replay.html?game=snake&step=135) · [Agent code](https://github.com/VagifIsma/snake-arena-agent/blob/main/smart_agent2.py) | [Reveal the solution](https://vagifisma.github.io/VagifIsma/replay.html?game=queens&step=0) · [Solver code](https://github.com/VagifIsma/puzzle-agents/blob/main/takim_adi.py) |
 
 ### Tech stack
 
@@ -17,14 +27,13 @@ I build tools for video processing, satellite telemetry and workflow automation.
 <a href="https://github.com/VagifIsma/x86-64-calculator/blob/main/calc.s"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/linux/linux-original.svg" width="32" height="32" alt="Linux" title="Linux · View code"></a>
 </p>
 
-## Selected projects
+## Tools and applications
 
 | Project | What to try |
 | --- | --- |
 | [DFDC frame extractor](https://github.com/VagifIsma/dfdc-frame-extractor) | Do Python and C++ produce identical frames? [Compare four runs](https://github.com/VagifIsma/dfdc-frame-extractor#local-comparison) covering 320 pixel-by-pixel checks. |
 | [Valentein](https://github.com/VagifIsma/Valentein) | [Follow a chocolate order](https://github.com/VagifIsma/Valentein#try-an-order) from a customer message to a stock reservation in PostgreSQL. |
 | [x86-64 calculator](https://github.com/VagifIsma/x86-64-calculator) | [Run a nested expression](https://github.com/VagifIsma/x86-64-calculator#build-and-run) through an assembly parser that checks signed overflow without a C runtime. |
-| [Puzzle Agents](https://github.com/VagifIsma/puzzle-agents) | [Explore the solver](https://github.com/VagifIsma/puzzle-agents#architecture) that tackles Queens, Tango and Slitherlink in one Python file. |
 | [Economic Development Analytics](https://github.com/VagifIsma/economic-development-analytics) | Compare growth and inflation across 217 economies and export the results as CSV. [**Live Demo ↗**](https://vagifisma.github.io/economic-development-analytics/) |
 
 ## Engineering experience
@@ -41,7 +50,6 @@ I co-developed ground station software in Rust for satellite telemetry. On the r
 I’ve participated in 10 hackathons and an ideathon, including the ÖzüX Puzzle Agents competition.
 
 - [BERT in Java](https://github.com/VagifIsma/SequenceProcessing/tree/master/src/main/java/SequenceProcessing/Bert) · My encoder contributions in a fork of SequenceProcessing.
-- [Competitive Snake AI](https://github.com/VagifIsma/snake-arena-agent) · The agent weighs reachable space against the shortest route to food.
 - [DatsEscape](https://github.com/VagifIsma/dats-escape) · Multiple agents plan routes around moving hazards.
 - [DFDC baseline](https://github.com/VagifIsma/dfdc-baseline) · An experimental classifier evaluated on source-grouped video pairs.
 
