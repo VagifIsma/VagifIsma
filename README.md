@@ -22,6 +22,15 @@ I cut daily drilling report preparation from about 30 minutes to under 7. A sche
 | **Can the shorter snake win?** Greedy leads 12 to 10 on turn 135. Step forward once to see why open space matters. | **Where can 16 queens fit?** Each row, column and region needs one queen. Even diagonal neighbors are forbidden. |
 | [Inspect turn 135](https://vagifisma.github.io/VagifIsma/replay.html?game=snake&step=135) · [Agent code](https://github.com/VagifIsma/snake-arena-agent/blob/main/smart_agent2.py) | [Reveal the solution](https://vagifisma.github.io/VagifIsma/replay.html?game=queens&step=0) · [Solver code](https://github.com/VagifIsma/puzzle-agents/blob/main/takim_adi.py) |
 
+<details>
+<summary><strong>DatsJingleBang · Can one move clear two crates?</strong></summary>
+
+[![DatsJingleBang agent exits a blast zone in two steps](https://raw.githubusercontent.com/snopshot26/hakaton/5cb07ec6031e8885caa97d56763f276848a924d6/docs/cover.gif)](https://github.com/VagifIsma/dats-jinglebang#replay-one-turn)
+
+The first step is still inside the blast. The second reaches safety. [Run my version of the route](https://github.com/VagifIsma/dats-jinglebang#replay-one-turn) · [Team animation by @snopshot26](https://github.com/snopshot26/hakaton#replay-one-turn)
+
+</details>
+
 ### Engineering toolkit
 
 **Mechanical design and simulation** · SOLIDWORKS, Autodesk Inventor, Ansys<br>
