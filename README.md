@@ -16,7 +16,7 @@ I co-developed ground station software in Rust to analyze satellite telemetry an
 
 | Project | What to look at |
 | --- | --- |
-| [Valentein · Chocolate studio](https://github.com/VagifIsma/VibeCode) | A FastAPI app turns customer messages into SQLite order drafts, flags missing details and suggests gifts by budget. It runs offline with English, Russian and Turkish examples. |
+| [Valentein · Chocolate studio](https://github.com/VagifIsma/Valentein) | A FastAPI app turns customer messages into SQLite order drafts, flags missing details and suggests gifts by budget. It runs offline with English, Russian and Turkish examples. |
 | [BERT in Java](https://github.com/VagifIsma/SequenceProcessing/tree/master/src/main/java/SequenceProcessing/Bert) | My contributions to a fork of SequenceProcessing include work on the encoder. Follow the path from multi-head attention through residual connections and layer normalization. |
 | [Puzzle Agents](https://github.com/VagifIsma/puzzle-agents) | One Python file generates and solves Queens, Tango and Slitherlink. The local checker passed 9/9 sample cases and 9/9 generated cases. |
 | [Competitive Snake AI](https://github.com/VagifIsma/snake-arena-agent) | The agent checks escape routes before chasing an apple. It won 10/10 local matches against Greedy across five seeds, playing both sides. |
