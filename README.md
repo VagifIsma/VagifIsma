@@ -1,4 +1,4 @@
-![Vagif Ismayilov (C1b3r_K1ng) — Software and systems](./orbit.gif)
+![Vagif Ismayilov (C1b3r_K1ng) — Engineer](./orbit.gif)
 
 **I’m Vagif Ismayilov. I build tools for video processing, satellite telemetry and automation.**
 
