@@ -1,6 +1,6 @@
-![Vagif Ismayilov — Software and systems](./header.svg)
+![Vagif Ismayilov (C1b3r_K1ng) — Software and systems](./header.svg)
 
-**`C1b3r_K1ng`** · [Portfolio and project demos](https://vagifisma.github.io/VagifIsma/)
+[Portfolio and project demos](https://vagifisma.github.io/VagifIsma/)
 
 I study Computer Science at **Özyeğin University** in Istanbul, specializing in hardware, systems and networks. I build tools for processing telemetry, planning routes and automating repetitive work.
 
