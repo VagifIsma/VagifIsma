@@ -1,6 +1,8 @@
-![Vagif Ismayilov (C1b3r_K1ng) — Software and systems](./header.svg)
+![Vagif Ismayilov (C1b3r_K1ng) — Software and systems](./orbit.gif)
 
 I build tools for video processing, satellite telemetry and workflow automation. I study Computer Science at **Özyeğin University** in Istanbul, focusing on hardware, systems and networks.
+
+[Watch a Snake match](https://github.com/VagifIsma/snake-arena-agent#interactive-demo) · [See Queens solved](https://github.com/VagifIsma/puzzle-agents#interactive-demo) · [Browse all repositories](https://github.com/VagifIsma?tab=repositories)
 
 ### Tech stack
 
@@ -17,15 +19,13 @@ I build tools for video processing, satellite telemetry and workflow automation.
 
 ## Selected projects
 
-| Project | What I built |
+| Project | What to try |
 | --- | --- |
-| [DFDC frame extractor](https://github.com/VagifIsma/dfdc-frame-extractor) | Python and C++ samplers share a cache and a frame selection policy. All 320 frame comparisons matched pixel for pixel. |
-| [Valentein](https://github.com/VagifIsma/Valentein) | A Next.js and FastAPI workspace for a chocolate shop. PostgreSQL updates orders and stock reservations in one transaction. |
-| [x86-64 calculator](https://github.com/VagifIsma/x86-64-calculator) | An assembly parser that evaluates expressions and checks signed overflow using Linux system calls for I/O. |
-| [Puzzle Agents](https://github.com/VagifIsma/puzzle-agents) | A single Python file that generates and solves Queens, Tango and Slitherlink puzzles. |
-| [Economic Development Analytics](https://github.com/VagifIsma/economic-development-analytics) · [**Live Demo ↗**](https://vagifisma.github.io/economic-development-analytics/) | An interactive dashboard for comparing five World Bank indicators across 217 economies and exporting the results as CSV. |
-
-[Project demos](https://vagifisma.github.io/VagifIsma/) · [All repositories](https://github.com/VagifIsma?tab=repositories)
+| [DFDC frame extractor](https://github.com/VagifIsma/dfdc-frame-extractor) | Do Python and C++ produce identical frames? [Compare four runs](https://github.com/VagifIsma/dfdc-frame-extractor#local-comparison) covering 320 pixel-by-pixel checks. |
+| [Valentein](https://github.com/VagifIsma/Valentein) | [Follow a chocolate order](https://github.com/VagifIsma/Valentein#try-an-order) from a customer message to a stock reservation in PostgreSQL. |
+| [x86-64 calculator](https://github.com/VagifIsma/x86-64-calculator) | [Run a nested expression](https://github.com/VagifIsma/x86-64-calculator#build-and-run) through an assembly parser that checks signed overflow without a C runtime. |
+| [Puzzle Agents](https://github.com/VagifIsma/puzzle-agents) | [Explore the solver](https://github.com/VagifIsma/puzzle-agents#architecture) that tackles Queens, Tango and Slitherlink in one Python file. |
+| [Economic Development Analytics](https://github.com/VagifIsma/economic-development-analytics) | Compare growth and inflation across 217 economies and export the results as CSV. [**Live Demo ↗**](https://vagifisma.github.io/economic-development-analytics/) |
 
 ## Engineering experience
 
