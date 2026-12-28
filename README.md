@@ -4,8 +4,6 @@
 
 I study Computer Science at **Özyeğin University** in Istanbul. I’m moving toward mechatronics to bring mechanical design, electronics and software together.
 
-[Meridian Ground Station](https://github.com/VagifIsma/meridian-ground-station) · [Replay the decisive turn](https://vagifisma.github.io/VagifIsma/replay.html?game=snake&step=135) · [Step through Queens](https://vagifisma.github.io/VagifIsma/replay.html?game=queens) · [All repositories](https://github.com/VagifIsma?tab=repositories)
-
 ## Engineering experience
 
 **[Meridian Ground Station](https://github.com/VagifIsma/meridian-ground-station) · Rust and Three.js**<br>
