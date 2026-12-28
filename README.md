@@ -2,7 +2,7 @@
 
 **I’m Vagif Ismayilov.** I design rover components, work with satellite telemetry and build tools that automate engineering tasks.
 
-I study Computer Science at **Özyeğin University** in Istanbul. I’m moving toward mechatronics to bring mechanical design, electronics and software together.
+I study Computer Science at **Özyeğin University** in Istanbul. Moving toward mechatronics to bring mechanical design, electronics and software together.
 
 ## Engineering experience
 
