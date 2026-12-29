@@ -54,6 +54,7 @@ The first step is still inside the blast. The second reaches safety. [Run my ver
 
 | Project | What to try |
 | --- | --- |
+| [Dress Code](https://github.com/VagifIsma/DRESSCODE) | [Plan a day](https://github.com/VagifIsma/DRESSCODE#try-a-day) with clothes you own. I added private sync, regional style comparisons and shared outfits to [the team project](https://github.com/snopshot26/DRESSCODE/pull/1). |
 | [DFDC frame extractor](https://github.com/VagifIsma/dfdc-frame-extractor) | Do Python and C++ produce identical frames? [Compare four runs](https://github.com/VagifIsma/dfdc-frame-extractor#local-comparison) covering 320 pixel-by-pixel checks. |
 | [Valentein](https://github.com/VagifIsma/Valentein) | [Follow a chocolate order](https://github.com/VagifIsma/Valentein#try-an-order) from a customer message to a stock reservation in PostgreSQL. |
 | [x86-64 calculator](https://github.com/VagifIsma/x86-64-calculator) | [Run a nested expression](https://github.com/VagifIsma/x86-64-calculator#build-and-run) through an assembly parser that checks signed overflow without a C runtime. |
